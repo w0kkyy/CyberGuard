@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CyberGuard — интерактивный тренажёр по основам цифровой безопасности.">
+  <meta name="theme-color" content="#0b1020">
+  <title>CyberGuard — цифровая безопасность</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="CyberGuard — главная">
+      <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+      <span>cyber<span class="brand-accent">guard</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#learn">Обучение</a><a href="#phishing">Фишинг-тренажёр</a><a href="#password">Пароли</a><a href="#quiz">Тест</a>
+    </nav>
+    <a class="top-cta" href="#quiz">Проверить знания <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> ТВОЯ ЦИФРОВАЯ ЗАЩИТА</div>
+        <h1>Будь умнее<br>интернет-<span class="gradient-text">угроз.</span></h1>
+        <p class="hero-lead">Научись замечать подозрительные сообщения, защищать аккаунты и увереннее чувствовать себя в цифровом мире.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#learn">Начать обучение <span>→</span></a>
+          <a class="button button-ghost" href="#phishing"><span class="play-icon">▶</span> Попробовать тренажёр</a>
+        </div>
+        <div class="hero-meta"><div class="avatar-stack"><i>⌘</i><i>盾</i><i>✓</i></div><span>Короткие уроки · Практика · Итоговый тест</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Иллюстрация цифровой защиты">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="shield-card">
+          <div class="shield-top"><span class="tiny-label">CYBERGUARD / SYSTEM</span><span class="status-pill"><b></b> ЗАЩИЩЕНО</span></div>
+          <div class="shield-art"><div class="shield-glow"></div><svg viewBox="0 0 220 250" role="img" aria-label="Щит с галочкой"><path d="M110 13 190 44v67c0 57-34 101-80 126-46-25-80-69-80-126V44z" fill="url(#shieldGrad)" stroke="#77a8ff" stroke-width="2"/><path d="m75 123 23 23 49-54" fill="none" stroke="#eaf4ff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="shieldGrad" x1="25" y1="15" x2="190" y2="230"><stop stop-color="#4f8dff"/><stop offset="1" stop-color="#2447b8"/></linearGradient></defs></svg></div>
+          <div class="shield-bottom"><div><strong>Уровень защиты</strong><span>Основы безопасности</span></div><div class="mini-progress"><i></i></div><b>01</b></div>
+        </div>
+        <div class="float-chip chip-left"><span class="chip-icon green">✓</span><div><b>Фишинг обнаружен</b><small>Подозрительная ссылка</small></div></div>
+        <div class="float-chip chip-right"><span class="chip-icon blue">⌁</span><div><b>Данные под контролем</b><small>Приватность важна</small></div></div>
+        <div class="visual-caption">ОБУЧАЙСЯ. ПРОВЕРЯЙ. ЗАЩИЩАЙСЯ.</div>
+      </div>
+      <div class="hero-scroll"><span></span> ЛИСТАЙ НИЖЕ</div>
+    </section>
+
+    <section class="stats section-wrap">
+      <div class="stat"><strong>01</strong><span>Изучай основы</span></div><div class="stat"><strong>02</strong><span>Тренируй внимательность</span></div><div class="stat"><strong>03</strong><span>Проверяй знания</span></div><div class="stat-note">Безопасность начинается<br>с простых привычек.</div>
+    </section>
+
+    <section class="section-wrap content-section" id="learn">
+      <div class="section-heading"><div><div class="eyebrow">БАЗА ЗНАНИЙ / 01</div><h2>Сначала — <span class="gradient-text">основы.</span></h2></div><p>Разберись в главных правилах. Каждый урок короткий и содержит практические советы.</p></div>
+      <div class="learning-grid">
+        <article class="learn-card learn-featured"><div class="card-topline"><span class="card-number">01 / 04</span><span class="card-symbol">⌁</span></div><div class="learn-icon purple">◈</div><h3>Фишинг и обман</h3><p>Как распознавать поддельные сообщения, сайты и попытки выманить личные данные.</p><button class="text-link" data-lesson="phishing">Открыть урок <span>↗</span></button></article>
+        <article class="learn-card"><div class="card-topline"><span class="card-number">02 / 04</span><span class="card-symbol">✳</span></div><div class="learn-icon blue">⌑</div><h3>Надёжные пароли</h3><p>Почему важны уникальные пароли и как не повторять один пароль везде.</p><button class="text-link" data-lesson="passwords">Открыть урок <span>↗</span></button></article>
+        <article class="learn-card"><div class="card-topline"><span class="card-number">03 / 04</span><span class="card-symbol">◎</span></div><div class="learn-icon green">⛨</div><h3>Двойная защита</h3><p>Что такое многофакторная аутентификация и зачем включать её в аккаунтах.</p><button class="text-link" data-lesson="mfa">Открыть урок <span>↗</span></button></article>
+        <article class="learn-card"><div class="card-topline"><span class="card-number">04 / 04</span><span class="card-symbol">⌘</span></div><div class="learn-icon orange">◉</div><h3>Личные данные</h3><p>Как ограничивать доступ к информации и осторожно делиться ею в сети.</p><button class="text-link" data-lesson="privacy">Открыть урок <span>↗</span></button></article>
+      </div>
+      <div class="lesson-panel" id="lessonPanel" hidden><button class="panel-close" id="lessonClose" aria-label="Закрыть">×</button><div class="eyebrow">МИНИ-УРОК</div><h3 id="lessonTitle"></h3><p id="lessonText"></p><ul id="lessonTips"></ul></div>
+    </section>
+
+    <section class="section-wrap content-section" id="phishing">
+      <div class="section-heading"><div><div class="eyebrow">ПРАКТИКА / 02</div><h2>Поймай <span class="gradient-text">фишинг.</span></h2></div><p>Перед тобой вымышленные сообщения. Определи, насколько им можно доверять, и узнай, какие признаки важны.</p></div>
+      <div class="trainer-shell">
+        <div class="trainer-sidebar"><div class="trainer-label"><span class="live-dot"></span> ТРЕНАЖЁР СИТУАЦИЙ</div><h3>Проверяй<br>до клика.</h3><p>Не спеши. Изучи отправителя, содержание и просьбы в сообщении.</p><div class="trainer-count"><strong id="scenarioCount">01</strong><span>/ 04 СИТУАЦИИ</span></div><div class="scenario-progress"><i id="scenarioProgress"></i></div><div class="trainer-tip"><span>✦</span> Настоящие сервисы не должны просить сообщать им пароль или код подтверждения.</div></div>
+        <div class="trainer-main"><div class="message-window"><div class="window-head"><div class="window-dots"><i></i><i></i><i></i></div><span>ПРИМЕР СООБЩЕНИЯ</span><span class="window-lock">▣</span></div><div class="message-meta"><div class="sender-avatar" id="senderAvatar">S</div><div><b id="senderName">Service Support</b><small id="senderAddress">notice@example.test</small></div><span class="message-time">сейчас</span></div><div class="message-body"><div class="message-subject" id="messageSubject">Требуется подтверждение</div><p id="messageText"></p><div class="fake-link" id="messageLink"></div></div></div>
+          <div class="answer-area"><div class="answer-title">Как оценишь это сообщение?</div><div class="answer-options"><button class="answer-option" data-answer="safe"><span class="option-icon">✓</span><span><b>Похоже на безопасное</b><small>Не вижу явных признаков обмана</small></span><i>→</i></button><button class="answer-option" data-answer="suspicious"><span class="option-icon">!</span><span><b>Подозрительное</b><small>Есть признаки возможного фишинга</small></span><i>→</i></button><button class="answer-option" data-answer="unclear"><span class="option-icon">?</span><span><b>Недостаточно информации</b><small>Нужно проверить дополнительный контекст</small></span><i>→</i></button></div><div class="feedback" id="scenarioFeedback" hidden aria-live="polite"></div><button class="button button-primary next-scenario" id="nextScenario" hidden>Следующая ситуация <span>→</span></button></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-wrap content-section password-section" id="password">
+      <div class="section-heading"><div><div class="eyebrow">ИНСТРУМЕНТ / 03</div><h2>Проверь <span class="gradient-text">пример пароля.</span></h2></div><p>Демонстрационная оценка сложности. Не вводи настоящий пароль — используй только придуманный пример.</p></div>
+      <div class="password-card"><div class="password-info"><div class="learn-icon blue">⌑</div><h3>Надёжность —<br>это привычка.</h3><p>Длинные уникальные пароли и менеджер паролей помогают лучше защитить аккаунты.</p><div class="privacy-note"><span>⌑</span><div><b>Локальная проверка</b><small>Текст анализируется только в браузере и не отправляется на сервер и не сохраняется.</small></div></div></div>
+        <div class="password-tool"><label for="passwordInput">ПРИДУМАЙ ТЕСТОВЫЙ ПРИМЕР</label><div class="password-input-wrap"><input id="passwordInput" type="text" autocomplete="off" placeholder="Например: River!Cloud_2040"><button id="clearPassword" aria-label="Очистить">×</button></div><div class="strength-head"><span>ОЦЕНКА СЛОЖНОСТИ</span><strong id="strengthLabel">Нет данных</strong></div><div class="strength-bars" id="strengthBars"><i></i><i></i><i></i><i></i><i></i></div><div class="password-checks"><div data-check="length"><span>○</span> Длина от 12 символов</div><div data-check="upper"><span>○</span> Есть заглавные и строчные буквы</div><div data-check="number"><span>○</span> Есть цифры</div><div data-check="symbol"><span>○</span> Есть специальные символы</div><div data-check="common"><span>○</span> Нет очевидного шаблона</div></div><p class="tool-disclaimer">Оценка учебная и приблизительная. Она не проверяет пароль по базам утечек и не гарантирует безопасность.</p></div></div>
+    </section>
+
+    <section class="section-wrap content-section quiz-section" id="quiz">
+      <div class="section-heading"><div><div class="eyebrow">ФИНАЛЬНАЯ ПРОВЕРКА / 04</div><h2>Что ты <span class="gradient-text">запомнил?</span></h2></div><p>Ответь на 10 вопросов по пройденным темам. После каждого ответа появится пояснение.</p></div>
+      <div class="quiz-shell" id="quizShell"><div class="quiz-top"><div><span class="quiz-kicker">CYBERGUARD KNOWLEDGE CHECK</span><h3>Итоговый тест</h3></div><div class="quiz-score"><span>ВОПРОС</span><b id="quizNumber">01 / 10</b></div></div><div class="quiz-progress"><i id="quizProgress"></i></div><div id="quizContent"><div class="quiz-question" id="quizQuestion"></div><div class="quiz-options" id="quizOptions"></div><div class="quiz-explanation" id="quizExplanation" hidden></div><button class="button button-primary quiz-next" id="quizNext" hidden>Далее <span>→</span></button></div></div>
+      <div class="quiz-result" id="quizResult" hidden><div class="result-icon">✦</div><div class="eyebrow">ТЕСТ ЗАВЕРШЁН</div><h3 id="resultTitle">Отличная работа!</h3><div class="result-score"><strong id="resultPoints">0/10</strong><span id="resultPercent">0%</span></div><p id="resultText"></p><div class="result-advice" id="resultAdvice"></div><button class="button button-primary" id="restartQuiz">Пройти ещё раз <span>↻</span></button></div>
+    </section>
+
+    <section class="final-cta section-wrap"><div class="cta-orb"></div><div class="eyebrow">ТВОЯ БЕЗОПАСНОСТЬ — В ТВОИХ РУКАХ</div><h2>Остановись. Подумай.<br><span class="gradient-text">Проверь.</span></h2><p>Несколько секунд внимательности могут помочь избежать серьёзных проблем.</p><a class="button button-primary" href="#home">Вернуться наверх <span>↑</span></a></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span>cyber<span class="brand-accent">guard</span></span></a><span>Учебный проект · Основы цифровой безопасности</span><a href="#home">НАВЕРХ ↑</a></footer>
+</body>
+</html>
